@@ -1,4 +1,6 @@
 "use client";
+
+import { API_BASE } from "@/lib/backend";
 import Image from "next/image";
 import { Formik, Form } from "formik";
 import * as Yup from "yup";
@@ -67,7 +69,7 @@ const VerifySection = () => {
 
     try {
       const response = await axios.get(
-        `${process.env.NEXT_PUBLIC_API_URL}/certificate/${values.serialNoStart}`,
+        `${API_BASE}/certificate/${values.serialNoStart}`,
         {
           headers: {
             "Content-Type": "application/json",
