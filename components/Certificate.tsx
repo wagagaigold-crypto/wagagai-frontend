@@ -1,4 +1,6 @@
 "use client";
+
+import { API_BASE } from "@/lib/backend";
 import React from "react";
 import { Box, Stack, Typography } from "@mui/material";
 import {
@@ -159,7 +161,7 @@ console.log(batchNumber)
           {/* Download PDF Button */}
           <Box sx={{ mt: 2, mb: 1, display: "flex", justifyContent: "center" }}>
             <a
-              href={`${process.env.NEXT_PUBLIC_API_URL}/certificate/${encodeURIComponent(serialNumber)}/pdf`}
+              href={`${API_BASE}/certificate/${encodeURIComponent(serialNumber)}/pdf`}
               download
               style={{ textDecoration: "none" }}
             >

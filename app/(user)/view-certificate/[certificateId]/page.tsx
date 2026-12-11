@@ -1,5 +1,7 @@
 "use client";
 
+import { API_BASE } from "@/lib/backend";
+
 import Certificate from "@/components/Certificate";
 import { CircularProgress, Stack } from "@mui/material";
 import axios from "axios";
@@ -17,7 +19,7 @@ const ViewCertificatePage = ({ params }: { params: Promise<{ certificateId: stri
   const verifyCertificate = async () => {
     try {
       const response = await axios.get(
-        `${process.env.NEXT_PUBLIC_API_URL}/certificate/${certificateId}`,
+        `${API_BASE}/certificate/${certificateId}`,
         {
           headers: { "Content-Type": "application/json" },
         }

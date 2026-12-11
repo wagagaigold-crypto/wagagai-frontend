@@ -1,5 +1,7 @@
 "use client";
 
+import { API_BASE } from "@/lib/backend";
+
 import * as React from "react";
 
 import Dialog from "@mui/material/Dialog";
@@ -203,7 +205,7 @@ const CertificateView = ({ handleClose, data }: CertificateModalProps) => {
                 {/* Download PDF Button */}
                 <Box sx={{ mt: 2, mb: 1, display: "flex", justifyContent: "center" }}>
                   <a
-                    href={`${process.env.NEXT_PUBLIC_API_URL}/certificate/${encodeURIComponent(serialNo)}/pdf`}
+                    href={`${API_BASE}/certificate/${encodeURIComponent(serialNo)}/pdf`}
                     download
                     style={{ textDecoration: "none" }}
                   >
