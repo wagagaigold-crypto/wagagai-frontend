@@ -13,7 +13,7 @@ const BACKEND_API_URL = (
 const PASS_HEADERS = [
   "content-type",
   "content-disposition",
-  "content-length",
+  
   "retry-after",
   "ratelimit-limit",
   "ratelimit-remaining",
